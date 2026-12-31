@@ -1,0 +1,18 @@
+"Che tiempo fa" è una piccola app meteo per la Campania. Copre solo la Campania e parla solo napoletano.
+
+Funzioni:
+
+* Meteo attuale, previsioni orarie per 24 ore e giornaliere per 7 giorni
+* Ricerca di comuni e frazioni della Campania
+* Paesi preferiti, salvati sul telefono
+* Meteo della posizione attuale. Fuori dalla Campania, l'app ti invita a tornare
+* L'ultima previsione resta disponibile senza rete
+* Tema chiaro e scuro
+
+Privacy:
+
+* Niente pubblicità, traccianti, account o Google Play Services
+* La posizione arriva dal servizio di Android e viene arrotondata a circa 1 km prima di chiedere le previsioni
+* Gli unici server contattati sono quelli di Open-Meteo, oppure i tuoi: gli indirizzi delle API si cambiano nelle impostazioni
+
+Dati meteo di Open-Meteo.com, con licenza CC BY 4.0. Confine regionale di ISTAT, con licenza CC BY.

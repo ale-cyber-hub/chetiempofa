@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright (C) 2026 ale-cyber-hub
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#FF8FA3B5"
+        android:pathData="M14,29a8,8 0 0,1 0,-16a11,11 0 0,1 21,-2a9,9 0 0,1 0,18z" />
+    <path
+        android:pathData="M11,36h6M12.5,33.4l3,5.2M15.5,33.4l-3,5.2 M21,41h6M22.5,38.4l3,5.2M25.5,38.4l-3,5.2 M31,36h6M32.5,33.4l3,5.2M35.5,33.4l-3,5.2"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FF64B5F6"
+        android:strokeLineCap="round" />
+</vector>

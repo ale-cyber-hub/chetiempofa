@@ -1,0 +1,18 @@
+"Che tiempo fa" ("what the weather is like") is a small weather app for Campania, the Italian region of Naples. It covers only Campania and speaks only Neapolitan.
+
+Features:
+
+* Current weather, hourly forecast for 24 hours and daily forecast for 7 days
+* Search for towns and villages in Campania
+* Favourite places, stored on your device
+* Forecast for your current position. Outside Campania, the app politely asks you to come back
+* The last forecast stays available offline
+* Light and dark theme
+
+Privacy:
+
+* No ads, no trackers, no account and no Google Play Services
+* The position comes from Android's own location service and is rounded to about 1 km before it is used to request the forecast
+* The only servers contacted are those of Open-Meteo, or your own: the API addresses can be changed in the settings
+
+Weather data by Open-Meteo.com, licensed under CC BY 4.0. Regional border by ISTAT, licensed under CC BY.

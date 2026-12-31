@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright (C) 2026 ale-cyber-hub
+
+  Lingua predefinita dell'app: napoletano.
+
+  Grafia usata: articoli 'o, 'a, 'e; "a" + articolo = ô, â, ê; "de" + articolo
+  = d''o, d''a, d''e; consonante doppia dove si pronuncia ('o ccafè).
+  Negli altri testi l'apostrofo va scritto con la barra davanti.
+-->
+<resources>
+    <string name="app_name">Che tiempo fa</string>
+
+    <!-- Home -->
+    <string name="feels_like">Pare comme si facesse %1$d°</string>
+    <string name="humidity">Ummedità</string>
+    <string name="wind">Viento</string>
+    <string name="rain">Acqua</string>
+    <string name="sunrise">Sponta \'o sole</string>
+    <string name="sunset">Cala \'o sole</string>
+    <string name="hourly_title">Ora pe ora</string>
+    <string name="daily_title">\'E juorne appriesso</string>
+    <string name="now">Mo</string>
+    <!-- Nessun preferito e nessuna posizione -->
+    <string name="home_empty">Ccà ancora nun ce sta niente. Cerca nu paese, o vedimmo addò staje.</string>
+    <!-- %1$s = orario, es. 13:30 -->
+    <string name="updated_at">Agghiurnato ê %1$s</string>
+    <!-- Dati dalla cache; %1$s = orario o giorno e orario -->
+    <string name="offline_notice">Nun ce sta linea. Chisto è \'o tiempo ca tenevo astipato: %1$s</string>
+    <string name="refresh">Agghiorna</string>
+    <!-- Attribuzione richiesta da Open-Meteo: lasciare com'è -->
+    <string name="attribution">Dati meteo: Open-Meteo.com (CC BY 4.0)</string>
+
+    <!-- Unità di misura -->
+    <string name="unit_temperature">%1$d°</string>
+    <string name="unit_percent">%1$d%%</string>
+    <string name="unit_speed">%1$d km/h</string>
+    <string name="unit_rain">%1$.1f mm</string>
+
+    <!-- Giorni -->
+    <string name="today">Ogge</string>
+    <string name="tomorrow">Dimane</string>
+    <string name="monday">Lunnerì</string>
+    <string name="tuesday">Marterì</string>
+    <string name="wednesday">Miercurì</string>
+    <string name="thursday">Gioverì</string>
+    <string name="friday">Viernarì</string>
+    <string name="saturday">Sàbbato</string>
+    <string name="sunday">Dummeneca</string>
+
+    <!-- Preferiti -->
+    <string name="favorite_add">Astipa stu posto</string>
+    <string name="favorite_remove">Lieva stu posto</string>
+
+    <!-- Ricerca -->
+    <string name="search_title">Cerca nu paese</string>
+    <string name="search_hint">Comme se chiamma?</string>
+    <string name="search_empty">Dint\'â Campania nun aggio truvato niente cu stu nomme.</string>
+
+    <string name="search_clear">Scancella</string>
+
+    <!-- Posizione GPS -->
+    <string name="location_find">Addò stongo?</string>
+    <string name="location_here">Addò staje mo</string>
+    <string name="location_searching">Stongo vedenno addò staje…</string>
+    <string name="location_outside">Uè, ma addò staje? Fora d\'\'a Campania nun saccio niente. Tuorna ampressa, ca \'o ccafè se fa friddo!</string>
+    <string name="location_denied">Si nun me daje \'o permesso, comme faccio a sapé addò staje?</string>
+    <string name="location_disabled">\'A posizione d\'\'o telefono sta stutata. Appicciala e prova n\'ata vota.</string>
+    <string name="location_unavailable">Nun riesco a capì addò staje. Prova n\'ata vota, o cerca nu paese.</string>
+
+    <!-- Errori -->
+    <string name="error_network">Nun ce sta linea. Vide nu poco \'a connessione e prova n\'ata vota.</string>
+    <string name="error_server">\'O server tene quacche guaio. Prova n\'ata vota cchiù tarde.</string>
+    <string name="error_response">\'O server ha rispuosto, ma nun se capisce niente.</string>
+    <string name="error_url">St\'indirizzo nun è buono: adda accummincià cu https://</string>
+    <string name="retry">Prova n\'ata vota</string>
+
+    <!-- Impostazioni -->
+    <string name="settings_title">Mpustaziune</string>
+    <string name="settings_theme">Culore</string>
+    <string name="theme_system">Comme sta \'o telefono</string>
+    <string name="theme_light">Chiaro</string>
+    <string name="theme_dark">Scuro</string>
+    <string name="settings_forecast_url">Indirizzo pe piglià \'o tiempo</string>
+    <string name="settings_geocoding_url">Indirizzo pe cercà \'e paise</string>
+    <string name="settings_save">Sarva</string>
+    <string name="settings_reset">Miette comm\'a primma</string>
+    <string name="settings_saved">Fatto!</string>
+    <string name="settings_border">Cunfine d\'\'a Campania: ISTAT (CC BY)</string>
+    <string name="settings_license">Software libbero, licenza GPL-3.0</string>
+    <string name="settings_source">Vide \'o codice</string>
+    <string name="back">Torna arreto</string>
+
+    <!-- Codici meteo WMO: accanto a ognuno, il significato -->
+    <!-- 0 sereno, di giorno e di notte -->
+    <string name="wmo_0_day">Ce sta nu bellu sole</string>
+    <string name="wmo_0_night">Nuttata serena</string>
+    <!-- 1 prevalentemente sereno, 2 parzialmente nuvoloso, 3 coperto -->
+    <string name="wmo_1">Quase sereno</string>
+    <string name="wmo_2">Nu poco annuvulato</string>
+    <string name="wmo_3">Cielo cupierto</string>
+    <!-- 45 nebbia, 48 nebbia con brina -->
+    <string name="wmo_45">Ce sta \'a neglia</string>
+    <string name="wmo_48">Neglia ca gela</string>
+    <!-- 51, 53, 55 pioviggine debole, moderata, fitta -->
+    <string name="wmo_51">Schizzechea appena appena</string>
+    <string name="wmo_53">Schizzechea</string>
+    <string name="wmo_55">Schizzechea fitto fitto</string>
+    <!-- 56, 57 pioviggine che gela, debole e fitta -->
+    <string name="wmo_56">Schizzechea e gela</string>
+    <string name="wmo_57">Schizzechea fitto e gela</string>
+    <!-- 61, 63, 65 pioggia debole, moderata, forte -->
+    <string name="wmo_61">Chiove, ma poco</string>
+    <string name="wmo_63">Chiove</string>
+    <string name="wmo_65">Chiove assaje</string>
+    <!-- 66, 67 pioggia che gela, debole e forte -->
+    <string name="wmo_66">Chiove e gela</string>
+    <string name="wmo_67">Chiove assaje e gela</string>
+    <!-- 71, 73, 75 neve debole, moderata, forte; 77 granuli di neve -->
+    <string name="wmo_71">Sciocca, ma poco</string>
+    <string name="wmo_73">Sciocca</string>
+    <string name="wmo_75">Sciocca assaje</string>
+    <string name="wmo_77">Acenielle \'e neve</string>
+    <!-- 80, 81, 82 rovesci deboli, moderati, violenti -->
+    <string name="wmo_80">Chiove e scampa</string>
+    <string name="wmo_81">Chiove forte e scampa</string>
+    <string name="wmo_82">Vene \'o ddiluvio</string>
+    <!-- 85, 86 rovesci di neve deboli e forti -->
+    <string name="wmo_85">Sciocca e scampa</string>
+    <string name="wmo_86">Sciocca forte e scampa</string>
+    <!-- 95 temporale, 96 e 99 temporale con grandine debole e forte -->
+    <string name="wmo_95">Lampe e truone</string>
+    <string name="wmo_96">Lampe, truone e grannene</string>
+    <string name="wmo_99">Lampe, truone e grannene assaje</string>
+    <string name="wmo_unknown">Nun se capisce che tiempo fa</string>
+</resources>

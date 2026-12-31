@@ -1,0 +1,30 @@
+# Bozza per fdroiddata: copiare in metadata/io.github.ale_cyber_hub.chetiempofa.yml
+# Prima della merge request:
+#  1. sostituire `commit` con l'hash completo del commit col tag v1.0.0;
+#  2. togliere questi commenti;
+#  3. controllare con `fdroid lint` e `fdroid build -l io.github.ale_cyber_hub.chetiempofa`.
+Categories:
+  - Weather
+License: GPL-3.0-or-later
+AuthorName: ale-cyber-hub
+SourceCode: https://github.com/ale-cyber-hub/chetiempofa
+IssueTracker: https://github.com/ale-cyber-hub/chetiempofa/issues
+Changelog: https://github.com/ale-cyber-hub/chetiempofa/releases
+
+AutoName: Che tiempo fa
+
+RepoType: git
+Repo: https://github.com/ale-cyber-hub/chetiempofa.git
+
+Builds:
+  - versionName: 1.0.0
+    versionCode: 1
+    commit: 0000000000000000000000000000000000000000
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 1.0.0
+CurrentVersionCode: 1
